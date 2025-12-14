@@ -16,7 +16,7 @@
     "@clerk/nextjs": "file:.yalc/@clerk/nextjs",
     "@clerk/shared": "file:.yalc/@clerk/shared",
     "@clerk/types": "file:.yalc/@clerk/types",
-    "next": "^13.2.0",
+    "next": "^16.0.10",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
