@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@clerk/nextjs": "latest",
-    "next": "12.3.4",
+    "next": "15.5.10",
     "react": "18.2.0",
     "react-dom": "18.2.0"
   },
